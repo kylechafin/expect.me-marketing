@@ -204,7 +204,10 @@
     },
     "aaron.codling": {
       "following": true,
-      "following_since": "2026-05-31"
+      "following_since": "2026-05-31",
+      "recommended": [
+        "2026-12-08"
+      ]
     },
     "aaron.messer1.bikes": {
       "following": true,
@@ -2103,7 +2106,10 @@
     },
     "collin.daulong.travel": {
       "following": true,
-      "following_since": "2026-05-31"
+      "following_since": "2026-05-31",
+      "recommended": [
+        "2026-12-08"
+      ]
     },
     "collin_palotto": {
       "following": true,
@@ -8540,7 +8546,10 @@
     },
     "thebikefitterllc": {
       "following": true,
-      "following_since": "2026-05-30"
+      "following_since": "2026-05-30",
+      "recommended": [
+        "2026-12-08"
+      ]
     },
     "theclydesdalerider": {
       "following": true,
@@ -8594,7 +8603,10 @@
     },
     "theloadingdocknh": {
       "following": true,
-      "following_since": "2026-05-30"
+      "following_since": "2026-05-30",
+      "recommended": [
+        "2026-12-08"
+      ]
     },
     "themonkeywrench": {
       "following": true,
@@ -8642,7 +8654,10 @@
     },
     "therangervt": {
       "following": true,
-      "following_since": "2026-05-30"
+      "following_since": "2026-05-30",
+      "recommended": [
+        "2026-12-08"
+      ]
     },
     "therealmickeyd413": {
       "follower": true,
@@ -8708,7 +8723,10 @@
     },
     "thibault_photo": {
       "following": true,
-      "following_since": "2026-05-30"
+      "following_since": "2026-05-30",
+      "recommended": [
+        "2026-12-08"
+      ]
     },
     "thistomboymum": {
       "following": true,
@@ -8798,7 +8816,10 @@
     },
     "tomcromwellcv": {
       "following": true,
-      "following_since": "2026-05-30"
+      "following_since": "2026-05-30",
+      "recommended": [
+        "2026-12-08"
+      ]
     },
     "tomdanielson": {
       "following": true,
@@ -8875,7 +8896,10 @@
     },
     "trailbuilders.tv": {
       "following": true,
-      "following_since": "2026-05-30"
+      "following_since": "2026-05-30",
+      "recommended": [
+        "2026-12-08"
+      ]
     },
     "trailheadbike": {
       "following": true,
@@ -9104,7 +9128,10 @@
     },
     "uvtrails": {
       "following": true,
-      "following_since": "2026-05-30"
+      "following_since": "2026-05-30",
+      "recommended": [
+        "2026-12-08"
+      ]
     },
     "valacharaptor": {
       "following": true,
@@ -9136,7 +9163,10 @@
     },
     "velocb": {
       "following": true,
-      "following_since": "2026-05-30"
+      "following_since": "2026-05-30",
+      "recommended": [
+        "2026-12-08"
+      ]
     },
     "velodramatick": {
       "investigated": [
@@ -9260,7 +9290,10 @@
     },
     "walkbikecounciladdisoncounty": {
       "following": true,
-      "following_since": "2026-05-30"
+      "following_since": "2026-05-30",
+      "recommended": [
+        "2026-12-08"
+      ]
     },
     "walkbikerockyhill": {
       "follower": true,
@@ -9500,7 +9533,10 @@
     },
     "winooski_bike_gang": {
       "following": true,
-      "following_since": "2026-05-30"
+      "following_since": "2026-05-30",
+      "recommended": [
+        "2026-12-08"
+      ]
     },
     "wmassnemba": {
       "following": true,
@@ -10195,6 +10231,24 @@
         "stowe_mtn_bike_academy"
       ],
       "order": "oldest"
+    },
+    {
+      "date": "2026-12-08",
+      "handles": [
+        "thebikefitterllc",
+        "theloadingdocknh",
+        "therangervt",
+        "thibault_photo",
+        "tomcromwellcv",
+        "trailbuilders.tv",
+        "uvtrails",
+        "velocb",
+        "walkbikecounciladdisoncounty",
+        "winooski_bike_gang",
+        "aaron.codling",
+        "collin.daulong.travel"
+      ],
+      "order": "oldest"
     }
   ],
   "imports": [
@@ -10205,6 +10259,6 @@
       "source": "/home/jkc/Downloads/instagram-rangerly.app-2026-11-01-Ni1r2IV4.zip"
     }
   ],
-  "updated": "2026-11-17",
+  "updated": "2026-12-08",
   "version": 1
 }
