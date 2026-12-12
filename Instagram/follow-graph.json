@@ -44,6 +44,14 @@
       "following": true,
       "following_since": "2026-06-04"
     },
+    "2brosmtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: last post 2025-07-17",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "2fingaz4you": {
       "following": true,
       "following_since": "2026-06-10"
@@ -67,6 +75,14 @@
     "3retts": {
       "following": true,
       "following_since": "2026-06-09"
+    },
+    "461chief_mtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: private, ratio 0.24",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "4dcyclingllc": {
       "following": true,
@@ -381,6 +397,14 @@
       "following": true,
       "following_since": "2026-06-18"
     },
+    "aidaninarizona": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: private",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "aiden_figliolini_bikes": {
       "following": true,
       "following_since": "2026-05-27",
@@ -495,6 +519,14 @@
     "all_hail_bob_ross": {
       "following": true,
       "following_since": "2026-06-11"
+    },
+    "all_terrain_thomas": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 910/3.5k ratio 0.26",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "allen.vielman82": {
       "follower": true,
@@ -850,6 +882,30 @@
       "following": true,
       "following_since": "2026-06-03"
     },
+    "az_emtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "438/446, posted 2026-10-22, eMTB POV, Arizona",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
+    },
+    "az_mtb_mob": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: last post 2026-08-04; AZ Santa Cruz Hightower 1.7k/2.1k",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
+    "azshredshed": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "750/625, posted 2026-10-29, MTB suspension service shop, Apache Junction AZ",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
+    },
     "b.i.k.e.a.h.o.l.i.c": {
       "follower": true,
       "follower_since": "2026-10-05",
@@ -1023,6 +1079,14 @@
       "source": "bearded_ginger_man",
       "verdict": "unclear"
     },
+    "bearjawaz": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "1.9k/3.5k (0.53, low end), posted 2026-11-17, MTB event series, Flagstaff AZ; flagged AI-generated profile",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
+    },
     "beauclark446": {
       "following": true,
       "following_since": "2026-06-24"
@@ -1033,6 +1097,14 @@
       ],
       "note": "rejected: private, 488/3051",
       "source": "laststopbike",
+      "verdict": "unclear"
+    },
+    "beddo_mtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: Hamburg, ratio 0.20",
+      "source": "stgeorgemtb",
       "verdict": "unclear"
     },
     "beerbikestacos": {
@@ -1100,6 +1172,14 @@
       "note": "rejected: ratio 1915/7625; FL eMTB",
       "source": "amyloualwaysblue",
       "verdict": "unclear"
+    },
+    "benjiridesbikes": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "726/669, posted 2026-12-07, hardtail/slopeduro, NorCal",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
     },
     "benmcgranaghan": {
       "following": true,
@@ -1281,6 +1361,14 @@
       "following": true,
       "following_since": "2026-06-04"
     },
+    "bikepeddlerutah": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 1.5k/470 ratio 3.2; Utah shop",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "bikepocing": {
       "follower": true,
       "follower_since": "2026-06-22",
@@ -1456,6 +1544,14 @@
       "following": true,
       "following_since": "2026-06-09"
     },
+    "bobot_mtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 2.4k/1.1k ratio 2.08 (just over), Arizona MTB - near miss",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "bodi_seeley": {
       "following": true,
       "following_since": "2026-06-24"
@@ -1492,6 +1588,14 @@
       "follower_since": "2026-05-28",
       "following": true,
       "following_since": "2026-05-28"
+    },
+    "brettknighton.mtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 1.4k/519 ratio 2.6",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "brian.hickman24": {
       "following": true,
@@ -1610,9 +1714,25 @@
       "following": true,
       "following_since": "2026-06-22"
     },
+    "cactuscitysenderos": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: last post 2026-09-01 (just over 3mo); Tucson AZ Mondraker 208/267 - near miss",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "cael_is_core51": {
       "following": true,
       "following_since": "2026-06-24"
+    },
+    "cal_shreds": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: minor (10-year-old, parent-run); ratio 2.35",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "caleb.m0rse": {
       "following": true,
@@ -1628,6 +1748,22 @@
     "calebwheel": {
       "following": true,
       "following_since": "2026-06-09"
+    },
+    "caliente_area_mtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 685/244 ratio 2.8; Lincoln County NV MTB alliance",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
+    "california_mtb_rider": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 17k/3.7k ratio 4.6",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "campbilsky": {
       "following": true,
@@ -1929,6 +2065,14 @@
       "following": true,
       "following_since": "2026-06-09"
     },
+    "chris_mtb_rider": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 2.2k/5.3k ratio 0.42, France",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "chriseldredge": {
       "following": true,
       "following_since": "2026-05-25",
@@ -2127,6 +2271,14 @@
       "following": true,
       "following_since": "2026-06-18"
     },
+    "colo_ryan": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: private; MTB Colorado 795/746 - otherwise fits",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "colton__ali": {
       "following": true,
       "following_since": "2026-06-04"
@@ -2219,6 +2371,14 @@
         "2026-11-01"
       ]
     },
+    "copper.cowboy.rides": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 806/2.2k ratio 0.36, Sedona AZ",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "cor3mic": {
       "following": true,
       "following_since": "2026-06-09"
@@ -2272,12 +2432,28 @@
       "following": true,
       "following_since": "2026-06-08"
     },
+    "crazywomanmtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: no location; 474/636, posted 2026-10-08, youth MTB coach - fits otherwise",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "crews.ishee": {
       "following": true,
       "following_since": "2026-05-28",
       "recommended": [
         "2026-11-12"
       ]
+    },
+    "crimson_cliffs_mtb_": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: youth team (minors), ratio 2.7",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "crnemba": {
       "following": true,
@@ -2401,6 +2577,14 @@
       ],
       "note": "rejected: private, 354/1311",
       "source": "laststopbike",
+      "verdict": "unclear"
+    },
+    "d_macmtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: last post 2026-05-03; AZ, Ari ambassador 284/191",
+      "source": "stgeorgemtb",
       "verdict": "unclear"
     },
     "dadridesmtb": {
@@ -2581,6 +2765,14 @@
     "dhartdad": {
       "following": true,
       "following_since": "2026-06-09"
+    },
+    "dhjones1980": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 227/1.9k ratio 0.12",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "dialedbymike": {
       "follower": true,
@@ -2811,6 +3003,14 @@
     "eatwell.lovelife": {
       "following": true,
       "following_since": "2026-06-03"
+    },
+    "ebikerock": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: Barcelona, Spain",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "ecfinn7": {
       "following": true,
@@ -3242,6 +3442,14 @@
       "following": true,
       "following_since": "2026-10-21"
     },
+    "fundtheadventures": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: last post 2026-07-29, ratio 2.16; Utah realtor/MTBer",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "futch_n_blsht": {
       "following": true,
       "following_since": "2026-06-08"
@@ -3388,6 +3596,14 @@
         "2026-11-01"
       ]
     },
+    "gethighridebikes": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 1.2k/7.9k ratio 0.15",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "getoutsidene": {
       "following": true,
       "following_since": "2026-06-03"
@@ -3473,6 +3689,14 @@
       ],
       "note": "rejected: last post 2026-08-09",
       "source": "downrangebikeworks",
+      "verdict": "unclear"
+    },
+    "gotoguylv": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: private; LV realtor/MTB 2.2k/2.5k",
+      "source": "stgeorgemtb",
       "verdict": "unclear"
     },
     "gpnemba": {
@@ -3685,12 +3909,36 @@
       "following": true,
       "following_since": "2026-06-03"
     },
+    "handy_miguel": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 754/5k ratio 0.15, dirt jump",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
+    "hankthecrank65": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: no location found; 682/515, posted 2026-11-29, MTB - fits otherwise",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "happytobehere_media": {
       "following": true,
       "following_since": "2026-05-28",
       "recommended": [
         "2026-11-13"
       ]
+    },
+    "hardtailparty": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 27k/2k ratio 13",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "hardwickmtbtrails": {
       "following": true,
@@ -3943,6 +4191,14 @@
       "following": true,
       "following_since": "2026-06-10"
     },
+    "iammotivatedmike": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: no clear MTB in recent grid, no location; 447/411 active",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "ianscaglione": {
       "following": true,
       "following_since": "2026-06-08"
@@ -3953,6 +4209,14 @@
       "recommended": [
         "2026-11-08"
       ]
+    },
+    "ibikeutah": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 5k/1.2k ratio 4.1; Utah cycling nonprofit",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "icathaid": {
       "following": true,
@@ -4217,6 +4481,14 @@
       "following": true,
       "following_since": "2026-06-03"
     },
+    "jay_mtb_az": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: last post 2026-06-06; Phoenix JensonUSA ambassador 2.8k/1.9k",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "jaydubb724": {
       "follower": true,
       "follower_since": "2026-06-10",
@@ -4275,6 +4547,14 @@
     "jenniferocious_15": {
       "following": true,
       "following_since": "2026-06-10"
+    },
+    "jeremy.bikes": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "1.3k/1.7k, posted 2026-12-07, trail MTB POV, Vancouver Island BC",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
     },
     "jeremymahler": {
       "following": true,
@@ -4784,6 +5064,14 @@
         "2026-11-01"
       ]
     },
+    "kingman_mtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "844/1.1k, posted 2026-11-27, trail development, Kingman AZ",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
+    },
     "kingston_duesing": {
       "following": true,
       "following_since": "2026-06-03"
@@ -4899,6 +5187,14 @@
       "following": true,
       "following_since": "2026-06-04"
     },
+    "kyleinthepnw": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "597/1.1k, posted 2026-12-07, singletrack/jump lines, PNW",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
+    },
     "kylel.mccoy": {
       "following": true,
       "following_since": "2026-06-10"
@@ -4939,6 +5235,14 @@
     "ladymad1": {
       "following": true,
       "following_since": "2026-06-03"
+    },
+    "lagunabikeshed": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "1.8k/2.4k, posted 2026-11-29, MTB shop/custom builds, Laguna shuttles, Rancho Santa Margarita CA",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
     },
     "lamps.mtb": {
       "follower": true,
@@ -5249,6 +5553,14 @@
       "following": true,
       "following_since": "2026-06-09"
     },
+    "lvmtb_trails": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: newest post read 2026-01-15; Las Vegas MTB 1.7k/2.3k - recheck recency by hand, may be a misread",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "lynds.19": {
       "following": true,
       "following_since": "2026-10-22"
@@ -5378,6 +5690,14 @@
       "recommended": [
         "2026-11-13"
       ]
+    },
+    "markhowermtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 658/3.3k ratio 0.20",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "markjwoodworth": {
       "following": true,
@@ -5634,6 +5954,22 @@
       "following": true,
       "following_since": "2026-10-08"
     },
+    "midlifecrisis_mtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: Finland, ratio 0.45",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
+    "midlifeshredder": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: latest post (2026-12-01) is a 'parting post' - looks like they're leaving; no location; ari.bikes ambassador 1.4k/718",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "mike.is.missing": {
       "following": true,
       "following_since": "2026-06-23"
@@ -5823,6 +6159,14 @@
       "source": "laststopbike",
       "verdict": "unclear"
     },
+    "mountain_biking_with_kyle": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: last post 2025-10-13",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "mountainhighfly": {
       "investigated": [
         "2026-11-17"
@@ -5842,6 +6186,22 @@
     "mr.t_cyco_mama": {
       "following": true,
       "following_since": "2026-06-12"
+    },
+    "mr_anderson480": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: private; AZ MTB 1.6k/2.6k",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
+    "mrsmindfulmtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: no location, reads UK; 1.2k/1.5k, posted 2026-11-25",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "mtb.cole13": {
       "follower": true,
@@ -5888,9 +6248,25 @@
       "following": true,
       "following_since": "2026-10-22"
     },
+    "mtb_daryl": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: UK",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "mtb_ernesta": {
       "following": true,
       "following_since": "2026-10-22"
+    },
+    "mtb_hiking_zionstinygetaway": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "513/489, posted 2026-12-03, MTB/gravel lodging near Zion, Apple Valley UT",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
     },
     "mtb_jenny_c": {
       "following": true,
@@ -5914,17 +6290,41 @@
       "source": "downrangebikeworks",
       "verdict": "unclear"
     },
+    "mtb_midlifejoy": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "586/618, posted 2026-12-07, singletrack, #utahmtb, Southern Utah / Pahvant trails",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
+    },
     "mtb_nativos": {
       "follower": true,
       "follower_since": "2026-06-09",
       "following": true,
       "following_since": "2026-06-09"
     },
+    "mtb_senior": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: last post 2026-08-04, posts from Cambodia",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "mtb_ski65": {
       "follower": true,
       "follower_since": "2026-07-02",
       "following": true,
       "following_since": "2026-06-11"
+    },
+    "mtb_trail_shredders": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: UK Lake District",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "mtb_zoomies": {
       "investigated": [
@@ -5949,6 +6349,14 @@
       "note": "888/951, posted 2026-10-12, NE Dirt MTB podcast, NH (603), father of 3",
       "source": "laststopbike",
       "verdict": "follow"
+    },
+    "mtbcoachmatt": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 76/198 ratio 0.38; high-school team ride leader",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "mtbcorey012": {
       "investigated": [
@@ -6007,6 +6415,14 @@
       "source": "downrangebikeworks",
       "verdict": "follow"
     },
+    "mtbmugz310": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 1.8k/8.2k ratio 0.22",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "mtbpeteinthepeaks": {
       "following": true,
       "following_since": "2026-10-22"
@@ -6032,6 +6448,14 @@
         "2026-11-08"
       ]
     },
+    "mtbtv_sd": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 673/1.4k ratio 0.47, only 4 posts; San Diego MTB, posted 2026-10-21 - near miss",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "mtbvermont": {
       "following": true,
       "following_since": "2026-05-18",
@@ -6053,6 +6477,14 @@
     "mtbx317": {
       "following": true,
       "following_since": "2026-06-03"
+    },
+    "mtn.misfits": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 769/3.1k ratio 0.25",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "mtn_queen_colleen": {
       "following": true,
@@ -6118,6 +6550,14 @@
     "myles.from.nowhere": {
       "following": true,
       "following_since": "2026-07-02"
+    },
+    "mymtbbuild": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 60k/3.6k ratio 16.7",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "mzo_mtb_adventurer": {
       "following": true,
@@ -6664,6 +7104,14 @@
       "following": true,
       "following_since": "2026-06-08"
     },
+    "parkerradermtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: minor (13-year-old stated); last post 2025-07",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "parkish._co": {
       "following": true,
       "following_since": "2026-05-26",
@@ -6727,6 +7175,14 @@
       "following": true,
       "following_since": "2026-06-13"
     },
+    "pditty619": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "1.2k/1.4k, posted 2026-12-07, MTB/trail builder + fishing, San Diego (619, pedalxtreme)",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
+    },
     "pdx_taco_tuesday_ride": {
       "follower": true,
       "follower_since": "2026-06-27",
@@ -6747,6 +7203,14 @@
       "recommended": [
         "2026-11-01"
       ]
+    },
+    "peakmale_performance_801": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "226/238, posted 2026-12-07, freeride MTB, TORQ ambassador, Northern Utah",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
     },
     "pearljam09": {
       "follower": true,
@@ -7000,6 +7464,14 @@
       "following": true,
       "following_since": "2026-06-08"
     },
+    "ptorres_mtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "314/328, posted 2026-10-31, MTB/trials, Bogus Basin ID, Evil bikes",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
+    },
     "puncheurchronicles": {
       "investigated": [
         "2026-11-05"
@@ -7077,6 +7549,14 @@
         "2026-11-01"
       ]
     },
+    "randomdudeonabike": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 448/2k ratio 0.23",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "raneem.mtb": {
       "following": true,
       "following_since": "2026-06-22"
@@ -7109,6 +7589,14 @@
     "reallifeofmatth": {
       "following": true,
       "following_since": "2026-06-10"
+    },
+    "realmtbginger": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: last post 2024-06",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "red_bird_crest_80k": {
       "following": true,
@@ -7283,6 +7771,14 @@
       "following": true,
       "following_since": "2026-06-03"
     },
+    "riderichfield": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 5.4k/545 ratio 9.9; Richfield UT shuttle",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "ridermondo": {
       "following": true,
       "following_since": "2026-06-09"
@@ -7290,6 +7786,14 @@
     "rideroastrepeat": {
       "following": true,
       "following_since": "2026-06-08"
+    },
+    "ridetheheavy": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "1.2k/1.1k, posted 2026-12-08, MTB after 50, US (Memorial Day ride)",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
     },
     "ridetyrant": {
       "following": true,
@@ -7303,6 +7807,14 @@
       "following": true,
       "following_since": "2026-06-08"
     },
+    "ridg_ridr": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 679/1.9k ratio 0.36",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "ridgeline802": {
       "following": true,
       "following_since": "2026-04-28",
@@ -7313,6 +7825,14 @@
     "ridin2rehab": {
       "following": true,
       "following_since": "2026-06-23"
+    },
+    "ridingmybestlife": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 2.3k/668 ratio 3.5",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "ridingthatfeeling": {
       "following": true,
@@ -7605,6 +8125,22 @@
       "following": true,
       "following_since": "2026-06-18"
     },
+    "santafemtnbiketours": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "3.1k/5.5k (0.58), posted 2026-12-06, guided MTB tours, Santa Fe NM",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
+    },
+    "santan_shredders": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 1.7k/4k ratio 0.41; AZ MTB group",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "sarah.hamlin_": {
       "following": true,
       "following_since": "2026-06-09"
@@ -7702,6 +8238,14 @@
     "sen.der.ella": {
       "following": true,
       "following_since": "2026-06-08"
+    },
+    "senderz.mtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: Australia (Uluru) and reads young",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "serenadebikes": {
       "investigated": [
@@ -7908,12 +8452,28 @@
       "following": true,
       "following_since": "2026-07-02"
     },
+    "slashinappalachian": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "81/84, posted 2026-11-18, MTB POV footage, VA Appalachians -> desert SW",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
+    },
     "slatevalleytrails": {
       "following": true,
       "following_since": "2026-04-28",
       "recommended": [
         "2026-11-01"
       ]
+    },
+    "slcmtnbikers": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "1.3k/996, posted 2026-12-04, MTB crew, Alchemy bikes, Salt Lake City UT",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
     },
     "slickrockmedia": {
       "investigated": [
@@ -7940,6 +8500,14 @@
     "smogenator": {
       "following": true,
       "following_since": "2026-06-22"
+    },
+    "smokintrails_": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "997/842, posted 2026-11-29, MTB/jumps, SSBMTB, Menifee CA",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
     },
     "smwhit10": {
       "following": true,
@@ -7970,6 +8538,14 @@
       "recommended": [
         "2026-11-01"
       ]
+    },
+    "so_ut_cyclist": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 1k/449 ratio 2.3; St George road/trail",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "sofaking.kyle": {
       "following": true,
@@ -8018,6 +8594,14 @@
         "2026-11-01"
       ]
     },
+    "southern.utah.gravel.trails": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: last post 2026-07-25; gravel more than MTB, Cedar City UT",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "sovt_trails": {
       "following": true,
       "following_since": "2026-04-28",
@@ -8040,6 +8624,14 @@
     "spenceradventure802": {
       "following": true,
       "following_since": "2026-05-31"
+    },
+    "spikemtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: no location; 313/470, posted 2026-12-06, MTB/fat bike - fits otherwise",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "spillane.timothy": {
       "follower": true,
@@ -8120,6 +8712,14 @@
     "steve.pucci": {
       "following": true,
       "following_since": "2026-06-04"
+    },
+    "steve.sanchez.flagstaff": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: labelled AI-generated profile, looks like a persona for bearjawaz; 211/236, Flagstaff, posted 2026-11-30",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "steve_estabrook": {
       "following": true,
@@ -8266,6 +8866,14 @@
       "following": true,
       "following_since": "2026-06-18"
     },
+    "sunrisedhmike": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "1.6k/2.9k (0.55), posted 2026-12-06, DH racing promoter/bike park, Boulder City NV",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
+    },
     "super_davez": {
       "following": true,
       "following_since": "2026-06-09"
@@ -8335,6 +8943,14 @@
     "szymanski3732": {
       "following": true,
       "following_since": "2026-06-19"
+    },
+    "t.a.s.utah": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 4.3k/1.1k ratio 3.75; Utah trail org",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "t.bird.iii": {
       "following": true,
@@ -8407,6 +9023,14 @@
       "following": true,
       "following_since": "2026-10-22"
     },
+    "tbs_taylorsville": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: last post 2026-06-29; Utah bike shop 483/625",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "tdbruce": {
       "following": true,
       "following_since": "2026-06-09"
@@ -8449,6 +9073,22 @@
     "tessafix": {
       "following": true,
       "following_since": "2026-06-24"
+    },
+    "texastrailblazn": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: last post 2026-08-08 (>3mo); Texas MTB 405/569",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
+    "texastrailtales": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "382/624, posted 2026-12-08, MTB Texas Hill Country (Brushy Creek)",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
     },
     "tgianco": {
       "follower": true,
@@ -8572,6 +9212,14 @@
     "thederoin": {
       "following": true,
       "following_since": "2026-06-01"
+    },
+    "thedestroyer_az": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 932/1.9k ratio 0.49 (just under); Phoenix MTB coach, posted 2026-12-02 - near miss",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "thehappymamil": {
       "following": true,
@@ -8706,6 +9354,22 @@
       "following": true,
       "following_since": "2026-06-22"
     },
+    "thetrailduckz": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "350/523, posted 2026-12-06, MTB + trail building, Perris CA",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
+    },
+    "thetrailtool": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: no location; 127/227, posted 2026-10-14, bikes",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "thewheelhouse_nh": {
       "following": true,
       "following_since": "2026-05-01",
@@ -8739,6 +9403,14 @@
     "thomasdewar_": {
       "following": true,
       "following_since": "2026-06-09"
+    },
+    "thomparsons": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "3.2k/2.3k, posted 2026-12-04, MTB/singlespeed video, full-time US RVer, racing True Grit Epic",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
     },
     "threesixtyevent": {
       "following": true,
@@ -8901,6 +9573,14 @@
         "2026-12-08"
       ]
     },
+    "trailgambler": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 306/911 ratio 0.34",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "trailheadbike": {
       "following": true,
       "following_since": "2026-05-25",
@@ -8916,6 +9596,14 @@
       "following": true,
       "following_since": "2026-10-22"
     },
+    "trailsandpedals": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "2.9k/2.9k, posted 2026-11-29, Trek Marlin MTB, Southern California",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
+    },
     "trailsidestays": {
       "investigated": [
         "2026-11-17"
@@ -8929,6 +9617,22 @@
       "follower_since": "2026-06-09",
       "following": true,
       "following_since": "2026-06-09"
+    },
+    "trainwreckmtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: last post 2026-08-28 (just over 3mo); CA (Mammoth/Kernville) 1.2k/1.8k - near miss",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
+    "travellightlaura": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 1.8k/5.9k ratio 0.31, travel blogger",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "travels_withterry": {
       "following": true,
@@ -8958,6 +9662,14 @@
     "trekoftheschrade": {
       "following": true,
       "following_since": "2026-10-22"
+    },
+    "trenn_mtb": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 744/4.4k ratio 0.17",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "trent36": {
       "following": true,
@@ -9011,6 +9723,14 @@
       "follower_since": "2026-05-27",
       "following": true,
       "following_since": "2026-05-27"
+    },
+    "turbo_mike_805": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "122/179, posted 2026-10-18, MTB at Rocky Peak / Haskell bike park, SoCal (805)",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
     },
     "turnest.erner": {
       "following": true,
@@ -9096,6 +9816,14 @@
         "2026-11-01"
       ]
     },
+    "utahfleaonthefly": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: private; Utah Ari ambassador",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
+    },
     "uv_rc_club": {
       "investigated": [
         "2026-11-14"
@@ -9155,6 +9883,14 @@
       "following": true,
       "following_since": "2026-06-08"
     },
+    "vegashyperadventures": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "1.3k/1.8k, posted 2026-12-04, eMTB + MTB apparel pop-up, Las Vegas NV",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
+    },
     "velo_rags": {
       "follower": true,
       "follower_since": "2026-06-22",
@@ -9179,6 +9915,14 @@
     "veloeros": {
       "following": true,
       "following_since": "2026-06-04"
+    },
+    "velozoom_az": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 1.5k/3.6k ratio 0.42, Mesa AZ bike shop",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "vera_bikes15": {
       "following": true,
@@ -9329,6 +10073,14 @@
     "wanderoutdooradventurehub": {
       "following": true,
       "following_since": "2026-06-01"
+    },
+    "wasatchsportphoto": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "rejected: 241/727 ratio 0.33",
+      "source": "stgeorgemtb",
+      "verdict": "unclear"
     },
     "watavt": {
       "following": true,
@@ -9613,6 +10365,14 @@
     "xaviernettleton": {
       "following": true,
       "following_since": "2026-06-09"
+    },
+    "xcmtblv": {
+      "investigated": [
+        "2026-12-08"
+      ],
+      "note": "2.6k/1.5k, posted 2026-12-05, XC/trail, JensonUSA/Magura sponsored, NV",
+      "source": "stgeorgemtb",
+      "verdict": "follow"
     },
     "xejnsolo": {
       "following": true,
