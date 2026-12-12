@@ -3824,7 +3824,10 @@
     },
     "greenfefo_fpv": {
       "following": true,
-      "following_since": "2026-06-01"
+      "following_since": "2026-06-01",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "greenmountainbikes": {
       "following": true,
@@ -4468,7 +4471,10 @@
     },
     "jameswallace.grindstonecoffee": {
       "following": true,
-      "following_since": "2026-06-01"
+      "following_since": "2026-06-01",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "jammo_bmx": {
       "following": true,
@@ -4822,7 +4828,10 @@
     },
     "joshua.lee.657": {
       "following": true,
-      "following_since": "2026-06-01"
+      "following_since": "2026-06-01",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "joshua_turner784": {
       "following": true,
@@ -4887,7 +4896,10 @@
     },
     "justice_jax_berry": {
       "following": true,
-      "following_since": "2026-06-01"
+      "following_since": "2026-06-01",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "justin.hocking.mtb": {
       "following": true,
@@ -5298,7 +5310,10 @@
     },
     "leachman21": {
       "following": true,
-      "following_since": "2026-06-01"
+      "following_since": "2026-06-01",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "leahmarie.bikes": {
       "follower": true,
@@ -5818,7 +5833,10 @@
     },
     "matthewmarkfoundation": {
       "following": true,
-      "following_since": "2026-06-01"
+      "following_since": "2026-06-01",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "mattk_vt": {
       "following": true,
@@ -7069,7 +7087,10 @@
     },
     "ozarkansan": {
       "following": true,
-      "following_since": "2026-06-01"
+      "following_since": "2026-06-01",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "ozarkoffroadcyclists": {
       "following": true,
@@ -7479,7 +7500,10 @@
     },
     "protijy_": {
       "following": true,
-      "following_since": "2026-06-01"
+      "following_since": "2026-06-01",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "psc_bikefit": {
       "follower": true,
@@ -7771,7 +7795,10 @@
     },
     "ridebadmoon": {
       "following": true,
-      "following_since": "2026-06-01"
+      "following_since": "2026-06-01",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "ridebikesdontdie": {
       "following": true,
@@ -7884,7 +7911,10 @@
     },
     "ripsmtb": {
       "following": true,
-      "following_since": "2026-06-01"
+      "following_since": "2026-06-01",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "riverbottombikes": {
       "following": true,
@@ -9247,7 +9277,10 @@
     },
     "thederoin": {
       "following": true,
-      "following_since": "2026-06-01"
+      "following_since": "2026-06-01",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "thedestroyer_az": {
       "investigated": [
@@ -9596,7 +9629,10 @@
     },
     "trail_blaze_her": {
       "following": true,
-      "following_since": "2026-06-01"
+      "following_since": "2026-06-01",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "trail_slager": {
       "following": true,
@@ -11061,6 +11097,24 @@
         "stinky_wizzleteats",
         "aaron.messer1.bikes",
         "drewsbikeshop"
+      ],
+      "order": "oldest"
+    },
+    {
+      "date": "2026-12-12",
+      "handles": [
+        "greenfefo_fpv",
+        "jameswallace.grindstonecoffee",
+        "joshua.lee.657",
+        "justice_jax_berry",
+        "leachman21",
+        "matthewmarkfoundation",
+        "ozarkansan",
+        "protijy_",
+        "ridebadmoon",
+        "ripsmtb",
+        "thederoin",
+        "trail_blaze_her"
       ],
       "order": "oldest"
     }
