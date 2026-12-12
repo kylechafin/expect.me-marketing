@@ -227,7 +227,10 @@
     },
     "aaron.messer1.bikes": {
       "following": true,
-      "following_since": "2026-06-01"
+      "following_since": "2026-06-01",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "aaron_prescott": {
       "investigated": [
@@ -2730,7 +2733,10 @@
     },
     "derekgeno": {
       "following": true,
-      "following_since": "2026-05-31"
+      "following_since": "2026-05-31",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "derekvanvliet": {
       "following": true,
@@ -2906,7 +2912,10 @@
     },
     "drewsbikeshop": {
       "following": true,
-      "following_since": "2026-06-01"
+      "following_since": "2026-06-01",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "driftlesscyclingtours": {
       "following": true,
@@ -3050,7 +3059,10 @@
     },
     "ekay_adventures": {
       "following": true,
-      "following_since": "2026-05-31"
+      "following_since": "2026-05-31",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "el.lobo.lupus": {
       "following": true,
@@ -3799,7 +3811,10 @@
     },
     "green.eggs.n.ham1": {
       "following": true,
-      "following_since": "2026-05-31"
+      "following_since": "2026-05-31",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "green_mountain_state_of_mind_": {
       "follower": true,
@@ -5633,7 +5648,10 @@
     },
     "manhuff": {
       "following": true,
-      "following_since": "2026-05-31"
+      "following_since": "2026-05-31",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "manny_kaydough": {
       "following": true,
@@ -5848,7 +5866,10 @@
     },
     "max_wulff1": {
       "following": true,
-      "following_since": "2026-05-31"
+      "following_since": "2026-05-31",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "maximusmedvesky": {
       "following": true,
@@ -6798,7 +6819,10 @@
     },
     "noreasterbackcountry": {
       "following": true,
-      "following_since": "2026-05-31"
+      "following_since": "2026-05-31",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "northcrazydriver": {
       "following": true,
@@ -7263,7 +7287,10 @@
     },
     "peter_vollers": {
       "following": true,
-      "following_since": "2026-05-31"
+      "following_since": "2026-05-31",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "peterjamison": {
       "following": true,
@@ -8211,7 +8238,10 @@
     },
     "sedonamtbacademy": {
       "following": true,
-      "following_since": "2026-05-31"
+      "following_since": "2026-05-31",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "see_quinn_go": {
       "following": true,
@@ -8623,7 +8653,10 @@
     },
     "spenceradventure802": {
       "following": true,
-      "following_since": "2026-05-31"
+      "following_since": "2026-05-31",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "spikemtb": {
       "investigated": [
@@ -8782,7 +8815,10 @@
     },
     "stinky_wizzleteats": {
       "following": true,
-      "following_since": "2026-05-31"
+      "following_since": "2026-05-31",
+      "recommended": [
+        "2026-12-12"
+      ]
     },
     "stoked_spokes": {
       "following": true,
@@ -11009,6 +11045,24 @@
         "collin.daulong.travel"
       ],
       "order": "oldest"
+    },
+    {
+      "date": "2026-12-12",
+      "handles": [
+        "derekgeno",
+        "ekay_adventures",
+        "green.eggs.n.ham1",
+        "manhuff",
+        "max_wulff1",
+        "noreasterbackcountry",
+        "peter_vollers",
+        "sedonamtbacademy",
+        "spenceradventure802",
+        "stinky_wizzleteats",
+        "aaron.messer1.bikes",
+        "drewsbikeshop"
+      ],
+      "order": "oldest"
     }
   ],
   "imports": [
@@ -11019,6 +11073,6 @@
       "source": "/home/jkc/Downloads/instagram-rangerly.app-2026-11-01-Ni1r2IV4.zip"
     }
   ],
-  "updated": "2026-12-08",
+  "updated": "2026-12-12",
   "version": 1
 }
